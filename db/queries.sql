@@ -38,7 +38,7 @@ WHERE email = $1;
 DELETE FROM usr WHERE email = $1;
 
     -- Busca o usuário pelo email (login)
-\bind 'lucascaczmareki@gmail.com' 'lucas123'
+\bind 'lucas@example.com' 'lucas123'
 SELECT email, "name" FROM usr
 WHERE email = $1 AND senha = crypt($2, senha) AND f_active = TRUE;
 

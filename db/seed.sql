@@ -7,7 +7,7 @@ CREATE EXTENSION IF NOT EXISTS pgcrypto;
 
 INSERT INTO usr (email, "name", senha, f_active) VALUES
     ('admin@gmail.com',             'Admin',            crypt ('admin123', gen_salt('bf')), TRUE),
-    ('lucascaczmareki@gmail.com',   'Lucas Caczmareki', crypt ('lucas123', gen_salt('bf')), TRUE),
+    ('lucas@example.com',   'Lucas Caczmareki', crypt ('lucas123', gen_salt('bf')), TRUE),
     ('joao@gmail.com',              'Joao Godinho',     crypt ('joao123', gen_salt('bf')),  TRUE);
     
 INSERT INTO equipment ("name", base_weight) VALUES
@@ -438,24 +438,24 @@ JOIN muscle m ON m."name" = v.musc_name;
 -- Meus 4 treinos: Upper A/B, Lower A/B
 
 INSERT INTO workout ("name", usrEmail) VALUES
-    ('Upper A', 'lucascaczmareki@gmail.com'),
-    ('Upper B', 'lucascaczmareki@gmail.com'),
-    ('Lower A', 'lucascaczmareki@gmail.com'),
-    ('Lower B', 'lucascaczmareki@gmail.com'),
+    ('Upper A', 'lucas@example.com'),
+    ('Upper B', 'lucas@example.com'),
+    ('Lower A', 'lucas@example.com'),
+    ('Lower B', 'lucas@example.com'),
 
-    ('Push 1', 'lucascaczmareki@gmail.com'),
-    ('Pull 1', 'lucascaczmareki@gmail.com'),
-    ('Legs 1', 'lucascaczmareki@gmail.com'),
-    ('Full Body 1', 'lucascaczmareki@gmail.com');
+    ('Push 1', 'lucas@example.com'),
+    ('Pull 1', 'lucas@example.com'),
+    ('Legs 1', 'lucas@example.com'),
+    ('Full Body 1', 'lucas@example.com');
 
 -- -----------------------------------------------------------------------------------------------
 
 -- insert de ROUTINE
 INSERT INTO routine ("name", usrEmail) VALUES
-    ('Tecnica - 2026/1',        'lucascaczmareki@gmail.com'),
-    ('Acumulacao - 2026/1',     'lucascaczmareki@gmail.com'),
-    ('Intensificacao - 2026/2', 'lucascaczmareki@gmail.com'),
-    ('Tecnica - 2026/2',        'lucascaczmareki@gmail.com');
+    ('Tecnica - 2026/1',        'lucas@example.com'),
+    ('Acumulacao - 2026/1',     'lucas@example.com'),
+    ('Intensificacao - 2026/2', 'lucas@example.com'),
+    ('Tecnica - 2026/2',        'lucas@example.com');
 
 -- -----------------------------------------------------------------------------------------------
 

@@ -31,3 +31,11 @@ build/
 
 ### VS Code ###
 .vscode/
+
+### Estudo pessoal ###
+/ESTUDO_BD.md
+/db/estudo.sql
+/db/data/
+
+### Senhas locais ###
+.env
